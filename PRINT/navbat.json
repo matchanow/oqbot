@@ -1,0 +1,2067 @@
+{
+ "bolaklar": [
+  {
+   "n": 1,
+   "guruh": "A",
+   "fayl": "01_ring_gear_11dona_PETG100.stl",
+   "asos": "ring_gear",
+   "soni": 11,
+   "material": "PETG 100%",
+   "olcham": [
+    60.0,
+    60.0,
+    10.0
+   ],
+   "hajm_sm3": 10.2,
+   "massa_g_dona": 13,
+   "osilgan_mm2": 0,
+   "stol_mm2": 1016,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "qol",
+    "bel"
+   ],
+   "asl_nom": "ring_gear v12"
+  },
+  {
+   "n": 2,
+   "guruh": "A",
+   "fayl": "02_ring_gear_2_11dona_PETG100.stl",
+   "asos": "ring_gear_2",
+   "soni": 11,
+   "material": "PETG 100%",
+   "olcham": [
+    60.0,
+    60.0,
+    14.0
+   ],
+   "hajm_sm3": 12.2,
+   "massa_g_dona": 15,
+   "osilgan_mm2": 36,
+   "stol_mm2": 1025,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "qol",
+    "bel"
+   ],
+   "asl_nom": "ring_gear v12"
+  },
+  {
+   "n": 3,
+   "guruh": "A",
+   "fayl": "03_satellite_base_11dona_PETG40.stl",
+   "asos": "satellite_base",
+   "soni": 11,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    41.9,
+    42.0,
+    4.0
+   ],
+   "hajm_sm3": 2.0,
+   "massa_g_dona": 1,
+   "osilgan_mm2": 0,
+   "stol_mm2": 634,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "qol",
+    "bel"
+   ],
+   "asl_nom": "satellite_base v3"
+  },
+  {
+   "n": 4,
+   "guruh": "A",
+   "fayl": "04_satellite_top_11dona_PETG40.stl",
+   "asos": "satellite_top",
+   "soni": 11,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    42.0,
+    41.9,
+    11.0
+   ],
+   "hajm_sm3": 9.1,
+   "massa_g_dona": 6,
+   "osilgan_mm2": 128,
+   "stol_mm2": 883,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "qol",
+    "bel"
+   ],
+   "asl_nom": "satellite_top v8"
+  },
+  {
+   "n": 5,
+   "guruh": "A",
+   "fayl": "05_Spur_Gear_12_teeth_44dona_PETG100.stl",
+   "asos": "Spur_Gear_12_teeth",
+   "soni": 44,
+   "material": "PETG 100%",
+   "olcham": [
+    13.9,
+    13.9,
+    10.0
+   ],
+   "hajm_sm3": 0.9,
+   "massa_g_dona": 1,
+   "osilgan_mm2": 18,
+   "stol_mm2": 77,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "qol",
+    "bel"
+   ],
+   "asl_nom": "Spur Gear (12 teeth)"
+  },
+  {
+   "n": 6,
+   "guruh": "A",
+   "fayl": "06_Spur_Gear_24_teeth_11dona_PETG100.stl",
+   "asos": "Spur_Gear_24_teeth",
+   "soni": 11,
+   "material": "PETG 100%",
+   "olcham": [
+    27.0,
+    26.9,
+    21.0
+   ],
+   "hajm_sm3": 7.3,
+   "massa_g_dona": 9,
+   "osilgan_mm2": 0,
+   "stol_mm2": 532,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "qol",
+    "bel"
+   ],
+   "asl_nom": "Spur Gear (24 teeth)"
+  },
+  {
+   "n": 7,
+   "guruh": "A",
+   "fayl": "07_generic_base_sts3215_11dona_PETG40_TAYANCH.stl",
+   "asos": "generic_base_sts3215",
+   "soni": 11,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    50.0,
+    65.0,
+    30.0
+   ],
+   "hajm_sm3": 47.6,
+   "massa_g_dona": 33,
+   "osilgan_mm2": 532,
+   "stol_mm2": 2119,
+   "tayanch": true,
+   "sigadi": true,
+   "modullar": [
+    "qol",
+    "bel"
+   ],
+   "asl_nom": "generic_base_sts3215 v7"
+  },
+  {
+   "n": 8,
+   "guruh": "B",
+   "fayl": "08_shoul_base_v4_2dona_PETG40_TAYANCH.stl",
+   "asos": "shoul_base_v4",
+   "soni": 2,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    110.0,
+    110.0,
+    101.4
+   ],
+   "hajm_sm3": 367.7,
+   "massa_g_dona": 257,
+   "osilgan_mm2": 4663,
+   "stol_mm2": 5028,
+   "tayanch": true,
+   "sigadi": true,
+   "modullar": [
+    "qol"
+   ],
+   "asl_nom": "shoul_base_v4 v10"
+  },
+  {
+   "n": 9,
+   "guruh": "B",
+   "fayl": "09_shoul_servo_mount_2dona_PETG40_TAYANCH.stl",
+   "asos": "shoul_servo_mount",
+   "soni": 2,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    69.5,
+    75.0,
+    115.0
+   ],
+   "hajm_sm3": 102.1,
+   "massa_g_dona": 71,
+   "osilgan_mm2": 433,
+   "stol_mm2": 1742,
+   "tayanch": true,
+   "sigadi": true,
+   "modullar": [
+    "qol"
+   ],
+   "asl_nom": "shoul_servo_mount v13"
+  },
+  {
+   "n": 10,
+   "guruh": "B",
+   "fayl": "10_shoul_servo_mount_cap_2dona_PETG40.stl",
+   "asos": "shoul_servo_mount_cap",
+   "soni": 2,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    69.5,
+    31.7,
+    5.0
+   ],
+   "hajm_sm3": 10.0,
+   "massa_g_dona": 7,
+   "osilgan_mm2": 0,
+   "stol_mm2": 1996,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "qol"
+   ],
+   "asl_nom": "shoul_servo_mount_cap v4"
+  },
+  {
+   "n": 11,
+   "guruh": "B",
+   "fayl": "11_shoul_bearing_shaft_2dona_PETG100.stl",
+   "asos": "shoul_bearing_shaft",
+   "soni": 2,
+   "material": "PETG 100%",
+   "olcham": [
+    80.0,
+    80.0,
+    18.0
+   ],
+   "hajm_sm3": 64.1,
+   "massa_g_dona": 81,
+   "osilgan_mm2": 204,
+   "stol_mm2": 4710,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "qol"
+   ],
+   "asl_nom": "shoul_bearing_shaft v8"
+  },
+  {
+   "n": 12,
+   "guruh": "B",
+   "fayl": "12_shoul_back_bearing_holder_2dona_PETG40.stl",
+   "asos": "shoul_back_bearing_holder",
+   "soni": 2,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    43.0,
+    43.0,
+    16.0
+   ],
+   "hajm_sm3": 15.0,
+   "massa_g_dona": 10,
+   "osilgan_mm2": 216,
+   "stol_mm2": 959,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "qol"
+   ],
+   "asl_nom": "shoul_back_bearing_holder v10"
+  },
+  {
+   "n": 13,
+   "guruh": "B",
+   "fayl": "13_shoul_to_upper_arm_v2_1dona_PETG40.stl",
+   "asos": "shoul_to_upper_arm_v2",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    65.2,
+    142.1,
+    44.0
+   ],
+   "hajm_sm3": 86.4,
+   "massa_g_dona": 60,
+   "osilgan_mm2": 29,
+   "stol_mm2": 6217,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "qol"
+   ],
+   "asl_nom": "shoul_to_upper_arm_v2 v4"
+  },
+  {
+   "n": 14,
+   "guruh": "B",
+   "fayl": "14_shoul_to_upper_arm_v2_Mirror_1dona_PETG40.stl",
+   "asos": "shoul_to_upper_arm_v2_Mirror",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    63.8,
+    141.9,
+    44.0
+   ],
+   "hajm_sm3": 86.4,
+   "massa_g_dona": 60,
+   "osilgan_mm2": 29,
+   "stol_mm2": 6217,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "qol"
+   ],
+   "asl_nom": "shoul_to_upper_arm_v2 v3(Mirror)"
+  },
+  {
+   "n": 15,
+   "guruh": "B",
+   "fayl": "15_should_to_upper_arm_back_v2_1dona_PETG40.stl",
+   "asos": "should_to_upper_arm_back_v2",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    63.8,
+    142.3,
+    56.0
+   ],
+   "hajm_sm3": 68.1,
+   "massa_g_dona": 48,
+   "osilgan_mm2": 112,
+   "stol_mm2": 4784,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "qol"
+   ],
+   "asl_nom": "should_to_upper_arm_back_v2 v4"
+  },
+  {
+   "n": 16,
+   "guruh": "B",
+   "fayl": "16_should_to_upper_arm_back_v2_Mirror_1dona_PETG40.stl",
+   "asos": "should_to_upper_arm_back_v2_Mirror",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    63.8,
+    141.9,
+    56.0
+   ],
+   "hajm_sm3": 68.1,
+   "massa_g_dona": 48,
+   "osilgan_mm2": 112,
+   "stol_mm2": 4784,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "qol"
+   ],
+   "asl_nom": "should_to_upper_arm_back_v2 v3(Mirror)"
+  },
+  {
+   "n": 17,
+   "guruh": "C",
+   "fayl": "17_Upper_arm_output_shaft_2dona_PETG100_TAYANCH.stl",
+   "asos": "Upper_arm_output_shaft",
+   "soni": 2,
+   "material": "PETG 100%",
+   "olcham": [
+    70.0,
+    52.0,
+    35.0
+   ],
+   "hajm_sm3": 40.3,
+   "massa_g_dona": 51,
+   "osilgan_mm2": 1061,
+   "stol_mm2": 1138,
+   "tayanch": true,
+   "sigadi": true,
+   "modullar": [
+    "qol"
+   ],
+   "asl_nom": "Upper_arm_output_shaft v7"
+  },
+  {
+   "n": 18,
+   "guruh": "C",
+   "fayl": "18_elbow_base_v3_1dona_PETG40_TAYANCH.stl",
+   "asos": "elbow_base_v3",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    71.4,
+    113.8,
+    48.0
+   ],
+   "hajm_sm3": 132.9,
+   "massa_g_dona": 93,
+   "osilgan_mm2": 1864,
+   "stol_mm2": 7423,
+   "tayanch": true,
+   "sigadi": true,
+   "modullar": [
+    "qol"
+   ],
+   "asl_nom": "elbow_base_v3 v10"
+  },
+  {
+   "n": 19,
+   "guruh": "C",
+   "fayl": "19_elbow_base_v3_Mirror_1dona_PETG40_TAYANCH.stl",
+   "asos": "elbow_base_v3_Mirror",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    70.0,
+    113.0,
+    48.0
+   ],
+   "hajm_sm3": 132.9,
+   "massa_g_dona": 93,
+   "osilgan_mm2": 1864,
+   "stol_mm2": 7423,
+   "tayanch": true,
+   "sigadi": true,
+   "modullar": [
+    "qol"
+   ],
+   "asl_nom": "elbow_base_v3 v4(Mirror)"
+  },
+  {
+   "n": 20,
+   "guruh": "C",
+   "fayl": "20_secondary_bearing_holder_2dona_PETG40.stl",
+   "asos": "secondary_bearing_holder",
+   "soni": 2,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    32.0,
+    32.0,
+    12.0
+   ],
+   "hajm_sm3": 5.6,
+   "massa_g_dona": 4,
+   "osilgan_mm2": 117,
+   "stol_mm2": 676,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "qol"
+   ],
+   "asl_nom": "secondary_bearing_holder v4"
+  },
+  {
+   "n": 21,
+   "guruh": "C",
+   "fayl": "21_elbow_2_forearm_1_1dona_PETG40.stl",
+   "asos": "elbow_2_forearm_1",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    98.5,
+    94.5,
+    16.4
+   ],
+   "hajm_sm3": 39.2,
+   "massa_g_dona": 27,
+   "osilgan_mm2": 344,
+   "stol_mm2": 3504,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "qol"
+   ],
+   "asl_nom": "elbow_2_forearm_1 v12"
+  },
+  {
+   "n": 22,
+   "guruh": "C",
+   "fayl": "22_elbow_2_forearm_1_Mirror_1dona_PETG40.stl",
+   "asos": "elbow_2_forearm_1_Mirror",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    61.5,
+    100.7,
+    16.4
+   ],
+   "hajm_sm3": 39.2,
+   "massa_g_dona": 27,
+   "osilgan_mm2": 344,
+   "stol_mm2": 3504,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "qol"
+   ],
+   "asl_nom": "elbow_2_forearm_1 v11(Mirror)"
+  },
+  {
+   "n": 23,
+   "guruh": "C",
+   "fayl": "23_elbow_2_forearm_2_1dona_PETG40_TAYANCH.stl",
+   "asos": "elbow_2_forearm_2",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    99.3,
+    97.1,
+    24.4
+   ],
+   "hajm_sm3": 29.7,
+   "massa_g_dona": 21,
+   "osilgan_mm2": 1029,
+   "stol_mm2": 1650,
+   "tayanch": true,
+   "sigadi": true,
+   "modullar": [
+    "qol"
+   ],
+   "asl_nom": "elbow_2_forearm_2 v13"
+  },
+  {
+   "n": 24,
+   "guruh": "C",
+   "fayl": "24_elbow_2_forearm_2_Mirror_1dona_PETG40_TAYANCH.stl",
+   "asos": "elbow_2_forearm_2_Mirror",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    62.6,
+    101.8,
+    24.4
+   ],
+   "hajm_sm3": 29.7,
+   "massa_g_dona": 21,
+   "osilgan_mm2": 1029,
+   "stol_mm2": 1650,
+   "tayanch": true,
+   "sigadi": true,
+   "modullar": [
+    "qol"
+   ],
+   "asl_nom": "elbow_2_forearm_2 v12(Mirror)"
+  },
+  {
+   "n": 25,
+   "guruh": "D",
+   "fayl": "25_generic_base_sts3215_v3_2dona_PETG40_TAYANCH.stl",
+   "asos": "generic_base_sts3215_v3",
+   "soni": 2,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    57.2,
+    43.1,
+    68.5
+   ],
+   "hajm_sm3": 52.6,
+   "massa_g_dona": 37,
+   "osilgan_mm2": 1513,
+   "stol_mm2": 1529,
+   "tayanch": true,
+   "sigadi": true,
+   "modullar": [
+    "qol"
+   ],
+   "asl_nom": "generic_base_sts3215_v3 v2"
+  },
+  {
+   "n": 26,
+   "guruh": "D",
+   "fayl": "26_forearm_yaw_shaft_2dona_PETG100.stl",
+   "asos": "forearm_yaw_shaft",
+   "soni": 2,
+   "material": "PETG 100%",
+   "olcham": [
+    43.0,
+    42.9,
+    11.4
+   ],
+   "hajm_sm3": 11.5,
+   "massa_g_dona": 15,
+   "osilgan_mm2": 322,
+   "stol_mm2": 1034,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "qol"
+   ],
+   "asl_nom": "forearm_yaw_shaft v3"
+  },
+  {
+   "n": 27,
+   "guruh": "D",
+   "fayl": "27_forearm_pitch_mount_v3_1dona_PETG40_TAYANCH.stl",
+   "asos": "forearm_pitch_mount_v3",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    89.7,
+    62.9,
+    41.3
+   ],
+   "hajm_sm3": 47.3,
+   "massa_g_dona": 33,
+   "osilgan_mm2": 1440,
+   "stol_mm2": 1458,
+   "tayanch": true,
+   "sigadi": true,
+   "modullar": [
+    "qol"
+   ],
+   "asl_nom": "forearm_pitch_mount_v3 v3"
+  },
+  {
+   "n": 28,
+   "guruh": "D",
+   "fayl": "28_forearm_pitch_mount_v3_Mirror_1dona_PETG40_TAYANCH.stl",
+   "asos": "forearm_pitch_mount_v3_Mirror",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    66.0,
+    66.0,
+    41.3
+   ],
+   "hajm_sm3": 47.3,
+   "massa_g_dona": 33,
+   "osilgan_mm2": 1440,
+   "stol_mm2": 1458,
+   "tayanch": true,
+   "sigadi": true,
+   "modullar": [
+    "qol"
+   ],
+   "asl_nom": "forearm_pitch_mount_v3 v3(Mirror)"
+  },
+  {
+   "n": 29,
+   "guruh": "D",
+   "fayl": "29_forearm_pitch_input_shaft_2dona_PETG100.stl",
+   "asos": "forearm_pitch_input_shaft",
+   "soni": 2,
+   "material": "PETG 100%",
+   "olcham": [
+    67.7,
+    49.6,
+    10.8
+   ],
+   "hajm_sm3": 9.3,
+   "massa_g_dona": 12,
+   "osilgan_mm2": 0,
+   "stol_mm2": 1271,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "qol"
+   ],
+   "asl_nom": "forearm_pitch_input_shaft v5"
+  },
+  {
+   "n": 30,
+   "guruh": "D",
+   "fayl": "30_forearm_pitch_input_shaft_back_2dona_PETG100.stl",
+   "asos": "forearm_pitch_input_shaft_back",
+   "soni": 2,
+   "material": "PETG 100%",
+   "olcham": [
+    33.0,
+    33.0,
+    6.8
+   ],
+   "hajm_sm3": 4.3,
+   "massa_g_dona": 5,
+   "osilgan_mm2": 0,
+   "stol_mm2": 710,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "qol"
+   ],
+   "asl_nom": "forearm_pitch_input_shaft_back v2"
+  },
+  {
+   "n": 31,
+   "guruh": "D",
+   "fayl": "31_forearm_pitch_output_shaft_2dona_PETG100.stl",
+   "asos": "forearm_pitch_output_shaft",
+   "soni": 2,
+   "material": "PETG 100%",
+   "olcham": [
+    67.7,
+    49.6,
+    20.0
+   ],
+   "hajm_sm3": 17.2,
+   "massa_g_dona": 22,
+   "osilgan_mm2": 101,
+   "stol_mm2": 1295,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "qol"
+   ],
+   "asl_nom": "forearm_pitch_output_shaft v4"
+  },
+  {
+   "n": 32,
+   "guruh": "D",
+   "fayl": "32_forearm_roll_mount_v2_1dona_PETG40_TAYANCH.stl",
+   "asos": "forearm_roll_mount_v2",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    54.4,
+    63.3,
+    35.6
+   ],
+   "hajm_sm3": 38.8,
+   "massa_g_dona": 27,
+   "osilgan_mm2": 1553,
+   "stol_mm2": 1132,
+   "tayanch": true,
+   "sigadi": true,
+   "modullar": [
+    "qol"
+   ],
+   "asl_nom": "forearm_roll_mount_v2 v2"
+  },
+  {
+   "n": 33,
+   "guruh": "D",
+   "fayl": "33_forearm_roll_mount_v2_Mirror_1dona_PETG40_TAYANCH.stl",
+   "asos": "forearm_roll_mount_v2_Mirror",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    54.0,
+    62.9,
+    35.4
+   ],
+   "hajm_sm3": 38.8,
+   "massa_g_dona": 27,
+   "osilgan_mm2": 1553,
+   "stol_mm2": 1132,
+   "tayanch": true,
+   "sigadi": true,
+   "modullar": [
+    "qol"
+   ],
+   "asl_nom": "forearm_roll_mount_v2 v2(Mirror)"
+  },
+  {
+   "n": 34,
+   "guruh": "D",
+   "fayl": "34_wrist_bearing_mount_1dona_PETG40.stl",
+   "asos": "wrist_bearing_mount",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    66.5,
+    72.7,
+    67.5
+   ],
+   "hajm_sm3": 27.1,
+   "massa_g_dona": 19,
+   "osilgan_mm2": 304,
+   "stol_mm2": 2078,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "qol"
+   ],
+   "asl_nom": "wrist_bearing_mount v7"
+  },
+  {
+   "n": 35,
+   "guruh": "D",
+   "fayl": "35_wrist_bearing_mount_Mirror_1dona_PETG40.stl",
+   "asos": "wrist_bearing_mount_Mirror",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    66.0,
+    72.0,
+    67.5
+   ],
+   "hajm_sm3": 27.1,
+   "massa_g_dona": 19,
+   "osilgan_mm2": 304,
+   "stol_mm2": 2078,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "qol"
+   ],
+   "asl_nom": "wrist_bearing_mount v7(Mirror)"
+  },
+  {
+   "n": 36,
+   "guruh": "E",
+   "fayl": "36_torso_base_mount_1dona_PETG40_TAYANCH.stl",
+   "asos": "torso_base_mount",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    126.0,
+    126.0,
+    91.6
+   ],
+   "hajm_sm3": 328.0,
+   "massa_g_dona": 229,
+   "osilgan_mm2": 2597,
+   "stol_mm2": 6079,
+   "tayanch": true,
+   "sigadi": true,
+   "modullar": [
+    "bel"
+   ],
+   "asl_nom": "torso_base_mount v7"
+  },
+  {
+   "n": 37,
+   "guruh": "E",
+   "fayl": "37_torso_base_bearing_mount_1dona_PETG40_TAYANCH.stl",
+   "asos": "torso_base_bearing_mount",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    126.0,
+    126.0,
+    25.0
+   ],
+   "hajm_sm3": 110.8,
+   "massa_g_dona": 77,
+   "osilgan_mm2": 667,
+   "stol_mm2": 4523,
+   "tayanch": true,
+   "sigadi": true,
+   "modullar": [
+    "bel"
+   ],
+   "asl_nom": "torso_base_bearing_mount v5"
+  },
+  {
+   "n": 38,
+   "guruh": "E",
+   "fayl": "38_torso_base_bearing_shaft_1dona_PETG100.stl",
+   "asos": "torso_base_bearing_shaft",
+   "soni": 1,
+   "material": "PETG 100%",
+   "olcham": [
+    97.9,
+    98.0,
+    17.5
+   ],
+   "hajm_sm3": 83.2,
+   "massa_g_dona": 106,
+   "osilgan_mm2": 0,
+   "stol_mm2": 7143,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "bel"
+   ],
+   "asl_nom": "torso_base_bearing_shaft v5"
+  },
+  {
+   "n": 39,
+   "guruh": "E",
+   "fayl": "39_torso_bearing_inner_shaft_1dona_PETG100_TAYANCH.stl",
+   "asos": "torso_bearing_inner_shaft",
+   "soni": 1,
+   "material": "PETG 100%",
+   "olcham": [
+    112.0,
+    70.0,
+    39.0
+   ],
+   "hajm_sm3": 160.1,
+   "massa_g_dona": 203,
+   "osilgan_mm2": 2899,
+   "stol_mm2": 2650,
+   "tayanch": true,
+   "sigadi": true,
+   "modullar": [
+    "bel"
+   ],
+   "asl_nom": "torso_bearing_inner_shaft v4"
+  },
+  {
+   "n": 40,
+   "guruh": "E",
+   "fayl": "40_torso_bearing_cap_4dona_PETG40.stl",
+   "asos": "torso_bearing_cap",
+   "soni": 4,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    43.0,
+    42.9,
+    16.5
+   ],
+   "hajm_sm3": 14.9,
+   "massa_g_dona": 10,
+   "osilgan_mm2": 165,
+   "stol_mm2": 1221,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "bel"
+   ],
+   "asl_nom": "torso_bearing_cap v2"
+  },
+  {
+   "n": 41,
+   "guruh": "E",
+   "fayl": "41_torso_front_bearing_holder_2dona_PETG40.stl",
+   "asos": "torso_front_bearing_holder",
+   "soni": 2,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    90.0,
+    185.0,
+    52.0
+   ],
+   "hajm_sm3": 222.1,
+   "massa_g_dona": 155,
+   "osilgan_mm2": 270,
+   "stol_mm2": 10869,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "bel"
+   ],
+   "asl_nom": "torso_front_bearing_holder v8"
+  },
+  {
+   "n": 42,
+   "guruh": "E",
+   "fayl": "42_torso_hinge_arm_1dona_PETG40_TAYANCH.stl",
+   "asos": "torso_hinge_arm",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    150.0,
+    90.0,
+    80.0
+   ],
+   "hajm_sm3": 240.6,
+   "massa_g_dona": 168,
+   "osilgan_mm2": 508,
+   "stol_mm2": 6395,
+   "tayanch": true,
+   "sigadi": true,
+   "modullar": [
+    "bel"
+   ],
+   "asl_nom": "torso_hinge_arm v10"
+  },
+  {
+   "n": 43,
+   "guruh": "E",
+   "fayl": "43_torso_hinge_arm_Mirror_1dona_PETG40_TAYANCH.stl",
+   "asos": "torso_hinge_arm_Mirror",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    150.0,
+    90.0,
+    80.0
+   ],
+   "hajm_sm3": 240.6,
+   "massa_g_dona": 168,
+   "osilgan_mm2": 508,
+   "stol_mm2": 6395,
+   "tayanch": true,
+   "sigadi": true,
+   "modullar": [
+    "bel"
+   ],
+   "asl_nom": "torso_hinge_arm v9(Mirror)"
+  },
+  {
+   "n": 44,
+   "guruh": "E",
+   "fayl": "44_torso_servo_arm_2dona_PETG40.stl",
+   "asos": "torso_servo_arm",
+   "soni": 2,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    43.0,
+    76.5,
+    14.0
+   ],
+   "hajm_sm3": 24.3,
+   "massa_g_dona": 17,
+   "osilgan_mm2": 165,
+   "stol_mm2": 1789,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "bel"
+   ],
+   "asl_nom": "torso_servo_arm v3"
+  },
+  {
+   "n": 45,
+   "guruh": "F",
+   "fayl": "45_generic_base_sts3215_v2_1dona_PETG40_TAYANCH.stl",
+   "asos": "generic_base_sts3215_v2",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    80.0,
+    60.0,
+    37.4
+   ],
+   "hajm_sm3": 127.4,
+   "massa_g_dona": 89,
+   "osilgan_mm2": 1229,
+   "stol_mm2": 3613,
+   "tayanch": true,
+   "sigadi": true,
+   "modullar": [
+    "bosh"
+   ],
+   "asl_nom": "generic_base_sts3215_v2 v4"
+  },
+  {
+   "n": 46,
+   "guruh": "F",
+   "fayl": "46_generic_base_sts3215_1dona_PETG40_TAYANCH.stl",
+   "asos": "generic_base_sts3215",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    46.0,
+    62.9,
+    35.4
+   ],
+   "hajm_sm3": 25.0,
+   "massa_g_dona": 17,
+   "osilgan_mm2": 854,
+   "stol_mm2": 1132,
+   "tayanch": true,
+   "sigadi": true,
+   "modullar": [
+    "bosh"
+   ],
+   "asl_nom": "generic_base_sts3215 v1"
+  },
+  {
+   "n": 47,
+   "guruh": "F",
+   "fayl": "47_head_pitch_mount_1dona_PETG40_TAYANCH.stl",
+   "asos": "head_pitch_mount",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    63.0,
+    63.0,
+    41.3
+   ],
+   "hajm_sm3": 46.5,
+   "massa_g_dona": 32,
+   "osilgan_mm2": 1796,
+   "stol_mm2": 1162,
+   "tayanch": true,
+   "sigadi": true,
+   "modullar": [
+    "bosh"
+   ],
+   "asl_nom": "head_pitch_mount v3"
+  },
+  {
+   "n": 48,
+   "guruh": "F",
+   "fayl": "48_heal_roll_shaft_1dona_PETG100.stl",
+   "asos": "heal_roll_shaft",
+   "soni": 1,
+   "material": "PETG 100%",
+   "olcham": [
+    80.0,
+    33.0,
+    11.0
+   ],
+   "hajm_sm3": 13.9,
+   "massa_g_dona": 18,
+   "osilgan_mm2": 101,
+   "stol_mm2": 2256,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "bosh"
+   ],
+   "asl_nom": "heal_roll_shaft v5"
+  },
+  {
+   "n": 49,
+   "guruh": "F",
+   "fayl": "49_neck_pitch_arm_left_1dona_PETG40.stl",
+   "asos": "neck_pitch_arm_left",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    131.5,
+    56.5,
+    10.0
+   ],
+   "hajm_sm3": 31.6,
+   "massa_g_dona": 22,
+   "osilgan_mm2": 0,
+   "stol_mm2": 4343,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "bosh"
+   ],
+   "asl_nom": "neck_pitch_arm_left v8"
+  },
+  {
+   "n": 50,
+   "guruh": "F",
+   "fayl": "50_neck_pitch_arm_right_1dona_PETG40.stl",
+   "asos": "neck_pitch_arm_right",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    131.5,
+    56.5,
+    12.0
+   ],
+   "hajm_sm3": 33.9,
+   "massa_g_dona": 24,
+   "osilgan_mm2": 0,
+   "stol_mm2": 4321,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "bosh"
+   ],
+   "asl_nom": "neck_pitch_arm_right v3"
+  },
+  {
+   "n": 51,
+   "guruh": "F",
+   "fayl": "51_depth_cam_mount_1dona_PETG40.stl",
+   "asos": "depth_cam_mount",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    85.0,
+    45.0,
+    35.0
+   ],
+   "hajm_sm3": 21.5,
+   "massa_g_dona": 15,
+   "osilgan_mm2": 0,
+   "stol_mm2": 3032,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "bosh"
+   ],
+   "asl_nom": "depth_cam_mount v3"
+  },
+  {
+   "n": 52,
+   "guruh": "G",
+   "fayl": "52_panja_wrist_to_hand_chap_1dona_PETG40.stl",
+   "asos": "panja_wrist_to_hand_chap",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    33.0,
+    64.5,
+    55.0
+   ],
+   "hajm_sm3": 21.4,
+   "massa_g_dona": 15,
+   "osilgan_mm2": 207,
+   "stol_mm2": 1454,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "panja"
+   ],
+   "asl_nom": "wrist_to_hand v1"
+  },
+  {
+   "n": 52,
+   "guruh": "G",
+   "fayl": "52_panja_wrist_to_hand_ong_1dona_PETG40.stl",
+   "asos": "panja_wrist_to_hand_ong",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    33.0,
+    64.5,
+    55.0
+   ],
+   "hajm_sm3": 21.4,
+   "massa_g_dona": 15,
+   "osilgan_mm2": 207,
+   "stol_mm2": 1454,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "panja"
+   ],
+   "asl_nom": "wrist_to_hand v1"
+  },
+  {
+   "n": 53,
+   "guruh": "G",
+   "fayl": "53_panja_palm_chap_1dona_PETG40.stl",
+   "asos": "panja_palm_chap",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    82.5,
+    110.4,
+    25.0
+   ],
+   "hajm_sm3": 44.0,
+   "massa_g_dona": 31,
+   "osilgan_mm2": 231,
+   "stol_mm2": 6378,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "panja"
+   ],
+   "asl_nom": "palm v1"
+  },
+  {
+   "n": 53,
+   "guruh": "G",
+   "fayl": "53_panja_palm_ong_1dona_PETG40.stl",
+   "asos": "panja_palm_ong",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    82.5,
+    110.4,
+    25.0
+   ],
+   "hajm_sm3": 44.0,
+   "massa_g_dona": 31,
+   "osilgan_mm2": 231,
+   "stol_mm2": 6378,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "panja"
+   ],
+   "asl_nom": "palm v1"
+  },
+  {
+   "n": 54,
+   "guruh": "G",
+   "fayl": "54_panja_thumb_servo_base_v2_chap_1dona_PETG40.stl",
+   "asos": "panja_thumb_servo_base_v2_chap",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    41.0,
+    61.9,
+    20.9
+   ],
+   "hajm_sm3": 9.2,
+   "massa_g_dona": 6,
+   "osilgan_mm2": 329,
+   "stol_mm2": 1131,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "panja"
+   ],
+   "asl_nom": "thumb_servo_base_v2 v3"
+  },
+  {
+   "n": 54,
+   "guruh": "G",
+   "fayl": "54_panja_thumb_servo_base_v2_ong_1dona_PETG40.stl",
+   "asos": "panja_thumb_servo_base_v2_ong",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    41.0,
+    61.9,
+    20.9
+   ],
+   "hajm_sm3": 9.2,
+   "massa_g_dona": 6,
+   "osilgan_mm2": 329,
+   "stol_mm2": 1131,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "panja"
+   ],
+   "asl_nom": "thumb_servo_base_v2 v3"
+  },
+  {
+   "n": 55,
+   "guruh": "G",
+   "fayl": "55_panja_thumb_base_chap_1dona_PETG40.stl",
+   "asos": "panja_thumb_base_chap",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    40.0,
+    19.5,
+    19.5
+   ],
+   "hajm_sm3": 7.4,
+   "massa_g_dona": 5,
+   "osilgan_mm2": 110,
+   "stol_mm2": 683,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "panja"
+   ],
+   "asl_nom": "thumb_base v1"
+  },
+  {
+   "n": 55,
+   "guruh": "G",
+   "fayl": "55_panja_thumb_base_ong_1dona_PETG40.stl",
+   "asos": "panja_thumb_base_ong",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    40.0,
+    19.5,
+    19.5
+   ],
+   "hajm_sm3": 7.4,
+   "massa_g_dona": 5,
+   "osilgan_mm2": 110,
+   "stol_mm2": 683,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "panja"
+   ],
+   "asl_nom": "thumb_base v1"
+  },
+  {
+   "n": 56,
+   "guruh": "G",
+   "fayl": "56_panja_thumb_base_bearing_plug_2dona_PETG100.stl",
+   "asos": "panja_thumb_base_bearing_plug",
+   "soni": 2,
+   "material": "PETG 100%",
+   "olcham": [
+    18.9,
+    19.0,
+    7.5
+   ],
+   "hajm_sm3": 1.4,
+   "massa_g_dona": 2,
+   "osilgan_mm2": 35,
+   "stol_mm2": 217,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "panja"
+   ],
+   "asl_nom": "thumb_base_bearing_plug v1"
+  },
+  {
+   "n": 57,
+   "guruh": "G",
+   "fayl": "57_panja_thumb_drive_arm_chap_1dona_PETG100.stl",
+   "asos": "panja_thumb_drive_arm_chap",
+   "soni": 1,
+   "material": "PETG 100%",
+   "olcham": [
+    34.0,
+    14.2,
+    20.7
+   ],
+   "hajm_sm3": 1.0,
+   "massa_g_dona": 1,
+   "osilgan_mm2": 49,
+   "stol_mm2": 148,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "panja"
+   ],
+   "asl_nom": "thumb_drive_arm v2"
+  },
+  {
+   "n": 57,
+   "guruh": "G",
+   "fayl": "57_panja_thumb_drive_arm_ong_1dona_PETG100.stl",
+   "asos": "panja_thumb_drive_arm_ong",
+   "soni": 1,
+   "material": "PETG 100%",
+   "olcham": [
+    34.0,
+    14.2,
+    20.7
+   ],
+   "hajm_sm3": 1.0,
+   "massa_g_dona": 1,
+   "osilgan_mm2": 49,
+   "stol_mm2": 148,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "panja"
+   ],
+   "asl_nom": "thumb_drive_arm v2"
+  },
+  {
+   "n": 58,
+   "guruh": "G",
+   "fayl": "58_panja_finger_mount_8dona_PETG40.stl",
+   "asos": "panja_finger_mount",
+   "soni": 8,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    11.0,
+    17.9,
+    16.4
+   ],
+   "hajm_sm3": 1.4,
+   "massa_g_dona": 1,
+   "osilgan_mm2": 80,
+   "stol_mm2": 132,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "panja"
+   ],
+   "asl_nom": "finger_mount v2"
+  },
+  {
+   "n": 59,
+   "guruh": "G",
+   "fayl": "59_panja_drive_arm_4dona_PETG100.stl",
+   "asos": "panja_drive_arm",
+   "soni": 4,
+   "material": "PETG 100%",
+   "olcham": [
+    20.0,
+    34.9,
+    9.3
+   ],
+   "hajm_sm3": 0.9,
+   "massa_g_dona": 1,
+   "osilgan_mm2": 128,
+   "stol_mm2": 105,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "panja"
+   ],
+   "asl_nom": "drive_arm v1"
+  },
+  {
+   "n": 60,
+   "guruh": "G",
+   "fayl": "60_panja_drive_arm_long_4dona_PETG100.stl",
+   "asos": "panja_drive_arm_long",
+   "soni": 4,
+   "material": "PETG 100%",
+   "olcham": [
+    20.0,
+    55.6,
+    5.0
+   ],
+   "hajm_sm3": 1.4,
+   "massa_g_dona": 2,
+   "osilgan_mm2": 19,
+   "stol_mm2": 285,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "panja"
+   ],
+   "asl_nom": "drive_arm_long v1"
+  },
+  {
+   "n": 61,
+   "guruh": "G",
+   "fayl": "61_panja_v4_main_drive_link_v8_10dona_PETG100.stl",
+   "asos": "panja_v4_main_drive_link_v8",
+   "soni": 10,
+   "material": "PETG 100%",
+   "olcham": [
+    14.0,
+    50.0,
+    17.0
+   ],
+   "hajm_sm3": 2.8,
+   "massa_g_dona": 4,
+   "osilgan_mm2": 107,
+   "stol_mm2": 430,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "panja"
+   ],
+   "asl_nom": "v4_main_drive_link v8 v2"
+  },
+  {
+   "n": 62,
+   "guruh": "G",
+   "fayl": "62_panja_v4_front_drive_link_v3_10dona_PETG100.stl",
+   "asos": "panja_v4_front_drive_link_v3",
+   "soni": 10,
+   "material": "PETG 100%",
+   "olcham": [
+    8.3,
+    44.8,
+    2.0
+   ],
+   "hajm_sm3": 0.4,
+   "massa_g_dona": 1,
+   "osilgan_mm2": 0,
+   "stol_mm2": 193,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "panja"
+   ],
+   "asl_nom": "v4_front_drive_link v3 v1"
+  },
+  {
+   "n": 63,
+   "guruh": "G",
+   "fayl": "63_panja_v5_front_link_10dona_PETG100.stl",
+   "asos": "panja_v5_front_link",
+   "soni": 10,
+   "material": "PETG 100%",
+   "olcham": [
+    12.4,
+    43.8,
+    15.0
+   ],
+   "hajm_sm3": 5.0,
+   "massa_g_dona": 6,
+   "osilgan_mm2": 69,
+   "stol_mm2": 317,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "panja"
+   ],
+   "asl_nom": "v5_front_link v2"
+  },
+  {
+   "n": 64,
+   "guruh": "H",
+   "fayl": "64_oyoq_chap_1_old_1dona_PETG40.stl",
+   "asos": "oyoq_chap_1_old",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    120.0,
+    62.0,
+    202.3
+   ],
+   "hajm_sm3": 105.9,
+   "massa_g_dona": 135,
+   "osilgan_mm2": 0,
+   "stol_mm2": 0,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "oyoq_statik"
+   ],
+   "asl_nom": "chap oyoq qobig'i, 1-segment (pastdan), old yarmi; ichki qovurg'a 4040 ga o'tiradi, M5 yon teshik"
+  },
+  {
+   "n": 65,
+   "guruh": "H",
+   "fayl": "65_oyoq_chap_1_orqa_1dona_PETG40.stl",
+   "asos": "oyoq_chap_1_orqa",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    120.0,
+    62.0,
+    202.3
+   ],
+   "hajm_sm3": 105.9,
+   "massa_g_dona": 135,
+   "osilgan_mm2": 0,
+   "stol_mm2": 0,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "oyoq_statik"
+   ],
+   "asl_nom": "chap oyoq qobig'i, 1-segment (pastdan), orqa yarmi; ichki qovurg'a 4040 ga o'tiradi, M5 yon teshik"
+  },
+  {
+   "n": 66,
+   "guruh": "H",
+   "fayl": "66_oyoq_chap_2_old_1dona_PETG40.stl",
+   "asos": "oyoq_chap_2_old",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    132.0,
+    64.0,
+    205.6
+   ],
+   "hajm_sm3": 117.0,
+   "massa_g_dona": 149,
+   "osilgan_mm2": 0,
+   "stol_mm2": 0,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "oyoq_statik"
+   ],
+   "asl_nom": "chap oyoq qobig'i, 2-segment (pastdan), old yarmi; ichki qovurg'a 4040 ga o'tiradi, M5 yon teshik"
+  },
+  {
+   "n": 67,
+   "guruh": "H",
+   "fayl": "67_oyoq_chap_2_orqa_1dona_PETG40.stl",
+   "asos": "oyoq_chap_2_orqa",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    132.0,
+    64.0,
+    205.6
+   ],
+   "hajm_sm3": 117.0,
+   "massa_g_dona": 149,
+   "osilgan_mm2": 0,
+   "stol_mm2": 0,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "oyoq_statik"
+   ],
+   "asl_nom": "chap oyoq qobig'i, 2-segment (pastdan), orqa yarmi; ichki qovurg'a 4040 ga o'tiradi, M5 yon teshik"
+  },
+  {
+   "n": 68,
+   "guruh": "H",
+   "fayl": "68_oyoq_chap_3_old_1dona_PETG40.stl",
+   "asos": "oyoq_chap_3_old",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    144.0,
+    66.0,
+    195.6
+   ],
+   "hajm_sm3": 123.3,
+   "massa_g_dona": 157,
+   "osilgan_mm2": 0,
+   "stol_mm2": 0,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "oyoq_statik"
+   ],
+   "asl_nom": "chap oyoq qobig'i, 3-segment (pastdan), old yarmi; ichki qovurg'a 4040 ga o'tiradi, M5 yon teshik"
+  },
+  {
+   "n": 69,
+   "guruh": "H",
+   "fayl": "69_oyoq_chap_3_orqa_1dona_PETG40.stl",
+   "asos": "oyoq_chap_3_orqa",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    144.0,
+    66.0,
+    195.6
+   ],
+   "hajm_sm3": 123.3,
+   "massa_g_dona": 157,
+   "osilgan_mm2": 0,
+   "stol_mm2": 0,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "oyoq_statik"
+   ],
+   "asl_nom": "chap oyoq qobig'i, 3-segment (pastdan), orqa yarmi; ichki qovurg'a 4040 ga o'tiradi, M5 yon teshik"
+  },
+  {
+   "n": 70,
+   "guruh": "H",
+   "fayl": "70_poyabzal_chap_uchi_1dona_PETG40_TAYANCH.stl",
+   "asos": "poyabzal_chap_uchi",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    166.7,
+    163.4,
+    70.0
+   ],
+   "hajm_sm3": 101.4,
+   "massa_g_dona": 129,
+   "osilgan_mm2": 0,
+   "stol_mm2": 0,
+   "tayanch": true,
+   "sigadi": true,
+   "modullar": [
+    "oyoq_statik"
+   ],
+   "asl_nom": "chap poyabzal, old (barmoq) yarmi; faner plitaga kiyiladi, ichiga ballast (qum/po'lat 1.5–2 kg)"
+  },
+  {
+   "n": 71,
+   "guruh": "H",
+   "fayl": "71_poyabzal_chap_tovoni_1dona_PETG40_TAYANCH.stl",
+   "asos": "poyabzal_chap_tovoni",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    166.8,
+    203.4,
+    70.0
+   ],
+   "hajm_sm3": 107.2,
+   "massa_g_dona": 136,
+   "osilgan_mm2": 0,
+   "stol_mm2": 0,
+   "tayanch": true,
+   "sigadi": true,
+   "modullar": [
+    "oyoq_statik"
+   ],
+   "asl_nom": "chap poyabzal, orqa (tovon) yarmi; faner plitaga kiyiladi, ichiga ballast (qum/po'lat 1.5–2 kg)"
+  },
+  {
+   "n": 72,
+   "guruh": "H",
+   "fayl": "72_oyoq_ong_1_old_1dona_PETG40.stl",
+   "asos": "oyoq_ong_1_old",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    120.0,
+    62.0,
+    202.3
+   ],
+   "hajm_sm3": 105.9,
+   "massa_g_dona": 135,
+   "osilgan_mm2": 0,
+   "stol_mm2": 0,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "oyoq_statik"
+   ],
+   "asl_nom": "ong oyoq qobig'i, 1-segment (pastdan), old yarmi; ichki qovurg'a 4040 ga o'tiradi, M5 yon teshik"
+  },
+  {
+   "n": 73,
+   "guruh": "H",
+   "fayl": "73_oyoq_ong_1_orqa_1dona_PETG40.stl",
+   "asos": "oyoq_ong_1_orqa",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    120.0,
+    62.0,
+    202.3
+   ],
+   "hajm_sm3": 105.9,
+   "massa_g_dona": 135,
+   "osilgan_mm2": 0,
+   "stol_mm2": 0,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "oyoq_statik"
+   ],
+   "asl_nom": "ong oyoq qobig'i, 1-segment (pastdan), orqa yarmi; ichki qovurg'a 4040 ga o'tiradi, M5 yon teshik"
+  },
+  {
+   "n": 74,
+   "guruh": "H",
+   "fayl": "74_oyoq_ong_2_old_1dona_PETG40.stl",
+   "asos": "oyoq_ong_2_old",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    132.0,
+    64.0,
+    205.6
+   ],
+   "hajm_sm3": 117.0,
+   "massa_g_dona": 149,
+   "osilgan_mm2": 0,
+   "stol_mm2": 0,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "oyoq_statik"
+   ],
+   "asl_nom": "ong oyoq qobig'i, 2-segment (pastdan), old yarmi; ichki qovurg'a 4040 ga o'tiradi, M5 yon teshik"
+  },
+  {
+   "n": 75,
+   "guruh": "H",
+   "fayl": "75_oyoq_ong_2_orqa_1dona_PETG40.stl",
+   "asos": "oyoq_ong_2_orqa",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    132.0,
+    64.0,
+    205.6
+   ],
+   "hajm_sm3": 117.0,
+   "massa_g_dona": 149,
+   "osilgan_mm2": 0,
+   "stol_mm2": 0,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "oyoq_statik"
+   ],
+   "asl_nom": "ong oyoq qobig'i, 2-segment (pastdan), orqa yarmi; ichki qovurg'a 4040 ga o'tiradi, M5 yon teshik"
+  },
+  {
+   "n": 76,
+   "guruh": "H",
+   "fayl": "76_oyoq_ong_3_old_1dona_PETG40.stl",
+   "asos": "oyoq_ong_3_old",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    144.0,
+    66.0,
+    195.6
+   ],
+   "hajm_sm3": 123.3,
+   "massa_g_dona": 157,
+   "osilgan_mm2": 0,
+   "stol_mm2": 0,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "oyoq_statik"
+   ],
+   "asl_nom": "ong oyoq qobig'i, 3-segment (pastdan), old yarmi; ichki qovurg'a 4040 ga o'tiradi, M5 yon teshik"
+  },
+  {
+   "n": 77,
+   "guruh": "H",
+   "fayl": "77_oyoq_ong_3_orqa_1dona_PETG40.stl",
+   "asos": "oyoq_ong_3_orqa",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    144.0,
+    66.0,
+    195.6
+   ],
+   "hajm_sm3": 123.3,
+   "massa_g_dona": 157,
+   "osilgan_mm2": 0,
+   "stol_mm2": 0,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "oyoq_statik"
+   ],
+   "asl_nom": "ong oyoq qobig'i, 3-segment (pastdan), orqa yarmi; ichki qovurg'a 4040 ga o'tiradi, M5 yon teshik"
+  },
+  {
+   "n": 78,
+   "guruh": "H",
+   "fayl": "78_poyabzal_ong_uchi_1dona_PETG40_TAYANCH.stl",
+   "asos": "poyabzal_ong_uchi",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    166.7,
+    163.4,
+    70.0
+   ],
+   "hajm_sm3": 101.4,
+   "massa_g_dona": 129,
+   "osilgan_mm2": 0,
+   "stol_mm2": 0,
+   "tayanch": true,
+   "sigadi": true,
+   "modullar": [
+    "oyoq_statik"
+   ],
+   "asl_nom": "ong poyabzal, old (barmoq) yarmi; faner plitaga kiyiladi, ichiga ballast (qum/po'lat 1.5–2 kg)"
+  },
+  {
+   "n": 79,
+   "guruh": "H",
+   "fayl": "79_poyabzal_ong_tovoni_1dona_PETG40_TAYANCH.stl",
+   "asos": "poyabzal_ong_tovoni",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    166.8,
+    203.4,
+    70.0
+   ],
+   "hajm_sm3": 107.2,
+   "massa_g_dona": 136,
+   "osilgan_mm2": 0,
+   "stol_mm2": 0,
+   "tayanch": true,
+   "sigadi": true,
+   "modullar": [
+    "oyoq_statik"
+   ],
+   "asl_nom": "ong poyabzal, orqa (tovon) yarmi; faner plitaga kiyiladi, ichiga ballast (qum/po'lat 1.5–2 kg)"
+  },
+  {
+   "n": 80,
+   "guruh": "H",
+   "fayl": "80_tos_1_chap_1dona_PETG40.stl",
+   "asos": "tos_1_chap",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    168.0,
+    100.0,
+    148.8
+   ],
+   "hajm_sm3": 169.7,
+   "massa_g_dona": 215,
+   "osilgan_mm2": 0,
+   "stol_mm2": 0,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "oyoq_statik"
+   ],
+   "asl_nom": "tos bloki, 1-segment (pastdan), chap yarmi; ustun va tos profiliga qovurg'a bilan o'tiradi"
+  },
+  {
+   "n": 81,
+   "guruh": "H",
+   "fayl": "81_tos_1_ong_1dona_PETG40.stl",
+   "asos": "tos_1_ong",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    168.0,
+    100.0,
+    148.8
+   ],
+   "hajm_sm3": 169.7,
+   "massa_g_dona": 215,
+   "osilgan_mm2": 0,
+   "stol_mm2": 0,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "oyoq_statik"
+   ],
+   "asl_nom": "tos bloki, 1-segment (pastdan), o`ng yarmi; ustun va tos profiliga qovurg'a bilan o'tiradi"
+  },
+  {
+   "n": 82,
+   "guruh": "H",
+   "fayl": "82_tos_2_chap_1dona_PETG40.stl",
+   "asos": "tos_2_chap",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    168.0,
+    100.0,
+    138.8
+   ],
+   "hajm_sm3": 156.4,
+   "massa_g_dona": 199,
+   "osilgan_mm2": 0,
+   "stol_mm2": 0,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "oyoq_statik"
+   ],
+   "asl_nom": "tos bloki, 2-segment (pastdan), chap yarmi; ustun va tos profiliga qovurg'a bilan o'tiradi"
+  },
+  {
+   "n": 83,
+   "guruh": "H",
+   "fayl": "83_tos_2_ong_1dona_PETG40.stl",
+   "asos": "tos_2_ong",
+   "soni": 1,
+   "material": "PETG 40% 4 devor",
+   "olcham": [
+    168.0,
+    100.0,
+    138.8
+   ],
+   "hajm_sm3": 156.4,
+   "massa_g_dona": 199,
+   "osilgan_mm2": 0,
+   "stol_mm2": 0,
+   "tayanch": false,
+   "sigadi": true,
+   "modullar": [
+    "oyoq_statik"
+   ],
+   "asl_nom": "tos bloki, 2-segment (pastdan), o`ng yarmi; ustun va tos profiliga qovurg'a bilan o'tiradi"
+  }
+ ],
+ "chiqarilgan": [
+  [
+   "chest_plate_holder_v2",
+   2,
+   "yig'ilmada yo'q: o'rnini sharnir qo'li / bosh asosi egallaydi"
+  ],
+  [
+   "ear",
+   1,
+   "quloq (SCS0009 servo) — bizga kerak emas"
+  ],
+  [
+   "ear_Mirror",
+   1,
+   "quloq (SCS0009 servo) — bizga kerak emas"
+  ],
+  [
+   "ear_servo_mount",
+   1,
+   "quloq (SCS0009 servo) — bizga kerak emas"
+  ],
+  [
+   "ear_servo_mount_Mirror",
+   1,
+   "quloq (SCS0009 servo) — bizga kerak emas"
+  ]
+ ],
+ "jami_xil": 88,
+ "jami_dona": 249,
+ "jami_hajm_sm3": 8091,
+ "massa_100_kg": 10.28,
+ "massa_taxmin_kg": 7.62
+}

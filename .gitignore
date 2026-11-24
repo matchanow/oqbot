@@ -1,0 +1,16 @@
+# Faqat ochiq tarqatsa bo'ladigan modellar. stl/ (Enceladus, CGTrader litsenziyasi) va qolgan hammasi kirmaydi.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/PRINT/
+!/3d/
+!/3d_v2/
+# oyoqlar qurilmaydi
+/PRINT/6[4-9]_*
+/PRINT/7[0-9]_*
+/PRINT/8[0-3]_*
+/PRINT/log*.txt
+*.blend1
+*.npz
+__pycache__/

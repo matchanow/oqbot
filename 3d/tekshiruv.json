@@ -1,0 +1,91 @@
+{
+ "qismlar": {
+  "01_bosh_old": {
+   "olcham_mm": [
+    166.8,
+    145.6,
+    205.0
+   ],
+   "bolaklar_soni": 1,
+   "hajm_sm3": 478.9,
+   "manifold": true
+  },
+  "02_bosh_orqa": {
+   "olcham_mm": [
+    155.7,
+    59.0,
+    205.0
+   ],
+   "bolaklar_soni": 1,
+   "hajm_sm3": 176.9,
+   "manifold": true
+  },
+  "03_doppi_qopqoq": {
+   "olcham_mm": [
+    154.8,
+    182.4,
+    28.2
+   ],
+   "bolaklar_soni": 1,
+   "hajm_sm3": 143.8,
+   "manifold": true
+  },
+  "04_koz_oynasi_andoza": {
+   "olcham_mm": [
+    138.0,
+    55.3,
+    64.0
+   ],
+   "bolaklar_soni": 1,
+   "hajm_sm3": 52.0,
+   "manifold": true
+  },
+  "05_quloq_ong": {
+   "olcham_mm": [
+    24.7,
+    73.9,
+    73.9
+   ],
+   "bolaklar_soni": 1,
+   "hajm_sm3": 61.8,
+   "manifold": true
+  },
+  "06_quloq_chap": {
+   "olcham_mm": [
+    24.7,
+    73.9,
+    73.9
+   ],
+   "bolaklar_soni": 1,
+   "hajm_sm3": 61.8,
+   "manifold": true
+  },
+  "07_ekran_tutqich_2ta": {
+   "olcham_mm": [
+    110.0,
+    16.0,
+    3.0
+   ],
+   "bolaklar_soni": 1,
+   "hajm_sm3": 5.2,
+   "manifold": true
+  }
+ },
+ "tuqnashuv_mm3": {
+  "visor_old": 0.0,
+  "visor_ekran": 0.0,
+  "ekran_old": 0.0,
+  "ekran_quloq": 0.0,
+  "old_orqa": 0.0,
+  "old_doppi": 0.0,
+  "orqa_doppi": 0.0,
+  "quloq_old": -0.0,
+  "quloq_doppi": 0.0
+ },
+ "yigilgan_bosh_mm": [
+  202.0,
+  201.1,
+  233.2
+ ],
+ "eng_yupqa_devor_mm": 2.2
+}
